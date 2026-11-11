@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#222222"/>
+  <!-- report page with folded corner -->
+  <path d="M17 9h22l10 10v32a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4z" fill="#FFFFFF"/>
+  <path d="M39 9v7a3 3 0 0 0 3 3h7z" fill="#D3D8D0"/>
+  <!-- heading line -->
+  <rect x="19" y="16" width="14" height="3.5" rx="1.75" fill="#B9BFB6"/>
+  <!-- rising line -->
+  <polyline points="19.5,44 26.5,36.5 32.5,40 42.5,28" fill="none" stroke="#FF6102" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42.5" cy="28" r="3.6" fill="#FF6102"/>
+</svg>
