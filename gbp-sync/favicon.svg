@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#FF6102"/>
+  <!-- map pin (a Google listing) -->
+  <path d="M32 56C32 56 13.5 38.5 13.5 26.5a18.5 18.5 0 0 1 37 0C50.5 38.5 32 56 32 56z" fill="#FFFFFF"/>
+  <!-- check mark (verified against the source of truth) -->
+  <path d="M23.5 26.5 L29.5 32.5 L40.5 20.5" fill="none" stroke="#FF6102" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

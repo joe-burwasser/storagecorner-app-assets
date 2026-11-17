@@ -12,6 +12,7 @@ can only show a favicon from a public image URL, so they're hosted here.
 | `ssd-dashboard/favicon-64.png` (+ 32, 180, svg) | Same-Store Sales Dashboard app: rising bars on purple (`favicon_url` setting) |
 | `competitor-rates/favicon-64.png` (+ 32, 180, svg) | Competitor Rate Survey map web app (`CRS.FAVICON_URL` in `src/00_Config.js`) |
 | `scg-reporting/favicon-64.png` (+ 32, 180, svg) | SCG Reporting dashboard: report page with a rising orange line on charcoal (`DASHBOARD_ICON_URL` setting) |
+| `gbp-sync/favicon-64.png` (+ 32, 180, svg) | GBP Sync web app: white map pin with an orange check on orange (`FAVICON_URL` in `src/server/webapp.ts`) |
 
 Nothing in this repo is confidential. The source of truth for these files is each app's own repo
-(e.g. `src/client/brand/` in the Due Diligence Checklist, CA Database UI and Same-Store Sales Dashboard apps, `assets/` in the Microfiche Pipeline, Competitor Rate Survey and SCG Reporting apps).
+(e.g. `src/client/brand/` in the Due Diligence Checklist, CA Database UI, Same-Store Sales Dashboard and GBP Sync apps, `assets/` in the Microfiche Pipeline, Competitor Rate Survey and SCG Reporting apps).
